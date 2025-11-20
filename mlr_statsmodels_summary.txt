@@ -1,0 +1,45 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  price   R-squared:                       0.697
+Model:                            OLS   Adj. R-squared:                  0.697
+Method:                 Least Squares   F-statistic:                     1494.
+Date:                Wed, 19 Nov 2025   Prob (F-statistic):               0.00
+Time:                        20:33:39   Log-Likelihood:            -1.5942e+05
+No. Observations:               11696   AIC:                         3.189e+05
+Df Residuals:                   11677   BIC:                         3.190e+05
+Df Model:                          18                                         
+Covariance Type:            nonrobust                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+const                   5.378e+05   1861.173    288.949      0.000    5.34e+05    5.41e+05
+bedrooms               -3.456e+04   2426.383    -14.242      0.000   -3.93e+04   -2.98e+04
+bathrooms               3.384e+04   3394.518      9.968      0.000    2.72e+04    4.05e+04
+living_area             8.731e+04   2164.545     40.338      0.000    8.31e+04    9.16e+04
+lot_area               -2438.0916   2677.871     -0.910      0.363   -7687.167    2810.984
+floors                  -681.8819   2620.011     -0.260      0.795   -5817.540    4453.777
+waterfront              5.139e+04   2044.397     25.138      0.000    4.74e+04    5.54e+04
+views                   3.542e+04   2228.368     15.896      0.000    3.11e+04    3.98e+04
+condition               1.935e+04   2072.234      9.337      0.000    1.53e+04    2.34e+04
+grade                   1.111e+05   3438.859     32.312      0.000    1.04e+05    1.18e+05
+area_above_basement     8.376e+04   2329.430     35.957      0.000    7.92e+04    8.83e+04
+area_basement            2.49e+04   2117.872     11.756      0.000    2.07e+04     2.9e+04
+lattitude                7.33e+04   1975.937     37.099      0.000    6.94e+04    7.72e+04
+longitude              -1.542e+04   2285.147     -6.747      0.000   -1.99e+04   -1.09e+04
+living_area_renov       1.267e+04   3220.394      3.934      0.000    6355.665     1.9e+04
+lot_area_renov         -7014.8720   2703.224     -2.595      0.009   -1.23e+04   -1716.101
+schools_nearby          1816.4502   1861.963      0.976      0.329   -1833.308    5466.209
+distance_airport        -926.8060   1862.418     -0.498      0.619   -4577.457    2723.845
+age_of_house            7.663e+04   2844.297     26.941      0.000    7.11e+04    8.22e+04
+years_since_renovation  3441.0468   1968.342      1.748      0.080    -417.233    7299.327
+==============================================================================
+Omnibus:                    11236.508   Durbin-Watson:                   1.989
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          1864167.246
+Skew:                           4.201   Prob(JB):                         0.00
+Kurtosis:                      64.275   Cond. No.                     8.94e+15
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The smallest eigenvalue is 7.5e-28. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.
